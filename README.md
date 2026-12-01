@@ -1,5 +1,12 @@
 # Julieta
 
+__THIS PROJECT IS ARCHIVED__
+
+_____
+
+The new version of Julieta is [Julieta V2](https://github.com/MarioAriasC/julieta-v2)
+
+-----
 [Lua](https://www.lua.org/) implementation of the [Monkey Language](https://monkeylang.org/)
 
 Julieta has many sibling implementations.
